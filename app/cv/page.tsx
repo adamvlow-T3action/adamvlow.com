@@ -26,7 +26,8 @@ const EXPERIENCE: Entry[] = [
     when: "2021 to 2025",
     title: "Director, Upward Bound",
     where: "University of Alaska Fairbanks",
-    blurb: "Served 160 students from 10 schools.",
+    blurb:
+      "Served 160 students from 10 schools across rural Alaska, and also became director of Upward Bound Math and Science in 2022.",
   },
   {
     when: "2019 to 2021",
