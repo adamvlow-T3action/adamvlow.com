@@ -50,11 +50,11 @@ const EXPERIENCE: Entry[] = [
       "Wrote curriculum for the NSF Modern Blanket Toss program.",
   },
   {
-    when: "2015 to 2024",
+    when: "2015 to 2019",
     title: "Chief Executive Officer",
     where: "A. Low Educational Services",
     blurb:
-      "STEM curriculum and teacher training, delivered in five states, Puerto Rico, Northern Ireland, and online. From 2020 to 2024, ran volunteer online and in-person trainings in the T3 Alliance curriculum with the Educating for Leadership nonprofit.",
+      "STEM curriculum and teacher training, delivered in five states, Puerto Rico, Northern Ireland, and online.",
   },
   {
     when: "2012 to 2015",
