@@ -9,9 +9,9 @@ type Entry = { when: string; title: string; where: string; blurb?: string };
 const EXPERIENCE: Entry[] = [
   { when: "2026 to present", title: "Board President", where: "T3 Action, Alaska nonprofit" },
   {
-    when: "2024 to 2026",
-    title: "Director",
-    where: "T3 Alaska Program, University of Alaska Fairbanks",
+    when: "2022 to 2026",
+    title: "Director, T3 Alaska Program",
+    where: "University of Alaska Fairbanks",
     blurb:
       "Led partnerships across Alaska, the UAF makerspace network, and Upward Bound.",
   },
