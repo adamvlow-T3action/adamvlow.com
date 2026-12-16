@@ -23,11 +23,16 @@ const EXPERIENCE: Entry[] = [
       "Ran online and in-person trainings in the T3 Alliance curriculum.",
   },
   {
-    when: "2019 to 2025",
+    when: "2021 to 2025",
     title: "Director, Upward Bound",
     where: "University of Alaska Fairbanks",
-    blurb:
-      "Served 160 students from 10 schools, and moved the summer program online in 2020.",
+    blurb: "Served 160 students from 10 schools.",
+  },
+  {
+    when: "2019 to 2021",
+    title: "Assistant Director, Upward Bound",
+    where: "University of Alaska Fairbanks",
+    blurb: "Moved the summer program online in 2020.",
   },
   {
     when: "2018 to 2019",
