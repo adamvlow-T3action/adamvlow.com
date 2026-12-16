@@ -16,13 +16,6 @@ const EXPERIENCE: Entry[] = [
       "Led partnerships across Alaska, the UAF makerspace network, and Upward Bound.",
   },
   {
-    when: "2020 to 2024",
-    title: "Director of Training (volunteer)",
-    where: "T3 Alliance, Educating for Leadership nonprofit",
-    blurb:
-      "Ran online and in-person trainings in the T3 Alliance curriculum.",
-  },
-  {
     when: "2021 to 2024",
     title: "Director, Upward Bound",
     where: "University of Alaska Fairbanks",
@@ -57,11 +50,11 @@ const EXPERIENCE: Entry[] = [
       "Wrote curriculum for the NSF Modern Blanket Toss program.",
   },
   {
-    when: "2015 to 2019",
+    when: "2015 to 2024",
     title: "Chief Executive Officer",
     where: "A. Low Educational Services",
     blurb:
-      "STEM curriculum and teacher training, delivered in five states, Puerto Rico, Northern Ireland, and online.",
+      "STEM curriculum and teacher training, delivered in five states, Puerto Rico, Northern Ireland, and online. From 2020 to 2024, ran volunteer online and in-person trainings in the T3 Alliance curriculum with the Educating for Leadership nonprofit.",
   },
   {
     when: "2012 to 2015",
