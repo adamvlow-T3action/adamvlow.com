@@ -23,7 +23,7 @@ const EXPERIENCE: Entry[] = [
       "Ran online and in-person trainings in the T3 Alliance curriculum.",
   },
   {
-    when: "2021 to 2025",
+    when: "2021 to 2024",
     title: "Director, Upward Bound",
     where: "University of Alaska Fairbanks",
     blurb:
